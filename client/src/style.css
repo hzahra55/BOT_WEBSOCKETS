@@ -1,0 +1,47 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+.container {
+  padding: 16px;
+}
+
+.status-bar {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.main-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.chat-messages {
+  height: 300px;
+  overflow-y: auto;
+  background: #020617;
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.message.user {
+  color: #60a5fa;
+}
+
+.message.bot {
+  color: #34d399;
+}
+
+.debug-panel {
+  background: #020617;
+  padding: 8px;
+  border-radius: 8px;
+  height: 300px;
+  overflow-y: auto;
+}

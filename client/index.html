@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Voice Agent</title>
+</head>
+
+<body>
+  <div class="container">
+    <div class="status-bar">
+      <div class="status">
+        Transport: <span id="connection-status">Disconnected</span>
+      </div>
+
+      <div class="agent-selection">
+        <select id="agent-select">
+          <option value="">Select an agent...</option>
+        </select>
+      </div>
+
+      <div class="controls">
+        <button id="toggle-btn" disabled>Connect</button>
+      </div>
+    </div>
+
+    <audio id="bot-audio" autoplay></audio>
+
+    <div class="main-layout">
+      <div class="chat-panel">
+        <h3>Chat</h3>
+        <div id="chat-messages" class="chat-messages">
+          <div class="welcome-message">
+            Select an agent and connect to start.
+          </div>
+        </div>
+      </div>
+
+      <div class="debug-panel">
+        <h3>Debug</h3>
+        <div id="debug-log"></div>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/app.ts"></script>
+  <link rel="stylesheet" href="/src/style.css" />
+</body>
+</html>

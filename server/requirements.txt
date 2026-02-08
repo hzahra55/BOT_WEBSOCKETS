@@ -1,0 +1,19 @@
+# ---- Core server ----
+fastapi[all]==0.116.1
+uvicorn==0.35.0
+python-dotenv==1.1.1
+loguru==0.7.3
+requests==2.32.5
+
+# ---- Pipecat (REFERENCE) ----
+pipecat==0.3.0
+pipecat-ai==0.0.81
+
+# ---- Audio / STT ----
+torch==2.7.1
+faster-whisper==1.1.1
+numpy==2.2.6
+
+# ---- WebSocket / serialization ----
+websockets==14.2
+protobuf~=5.29.3
